@@ -1,0 +1,67 @@
+name: servixa_v3
+description: "Bursa Endüstriyel Servis Ağı - Profesyonel Teknik Servis Platformu"
+publish_to: 'none'
+
+# Versiyon: 1.0.0 (Görünen sürüm) + 1 (Market için artan numara)
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  provider: ^6.1.1
+  intl: ^0.20.2
+  google_fonts: ^8.0.2
+  
+  # --- DOSYA VE MEDYA YÖNETİMİ ---
+  file_picker: ^8.0.0
+  url_launcher: ^6.2.5
+  # Market için önemli: Uzaktaki resimleri önbelleğe alarak performansı artırır
+  cached_network_image: ^3.3.1 
+
+  # --- GERÇEK VERİTABANI VE SERVİSLER ---
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  firebase_storage: ^12.1.0
+  # Market için önemli: Uygulama çökmelerini raporlar ✅
+  firebase_crashlytics: ^4.0.1 
+  # Analitik veriler için (Opsiyonel ama önerilir)
+  firebase_analytics: ^11.0.1
+  
+  # --- BİLDİRİM SİSTEMİ ---
+  firebase_messaging: ^15.0.0
+  flutter_local_notifications: ^17.2.2
+
+  # --- GÜVENLİK ---
+  # Kullanıcı verilerini güvenli depolamak için ✅
+  flutter_secure_storage: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# --- UYGULAMA İKONU AYARLARI ---
+# Not: assets/images/app_icon.png dosyanızın olduğundan emin olun.
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21 
+  # Android 8.0+ için adaptif ikon desteği ✅
+  adaptive_icon_background: "#FFFFFF" 
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    # Varsa diğer asset klasörlerini buraya eklemeye devam edebilirsin
